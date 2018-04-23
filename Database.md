@@ -22,3 +22,5 @@ The xml-files are written as /topics/[DiscussionID].xml. Meaning that the topics
 * postContent - text a user has typed when creating the post.
 
 ![Picture of database](https://github.com/JuhisVain/jrum/blob/master/other/DBmodel.jpg)
+
+#### note: Due to having to deploy this thing on azure, there is some strange code in "post_creator.php" in the function "createNewPost($content,$discussion)". You will most likely want to uncomment the "sensible server" part and remove the ' while (!fwrite(blabla)) ' stuff.
